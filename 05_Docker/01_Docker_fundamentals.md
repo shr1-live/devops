@@ -1,6 +1,6 @@
 # Docker Fundamentals (Week 2, Day 1)
 
-Plan: [[00_Learning_Plan]] (Week 2: containers). Builds on [[05_Filesystem_and_permissions]] (a container is just isolated processes and files) and [[04_Shell]].
+Plan: [[00_Learning_Plan]] (Week 2: containers). Builds on [[07_Filesystem_and_permissions]] (a container is just isolated processes and files) and [[04_Shell]].
 
 **Goal of the day:** know what an image and a container are, run and inspect containers, read logs, get a shell inside one, understand layers, and write and build a first Dockerfile.
 

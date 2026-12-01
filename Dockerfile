@@ -28,6 +28,11 @@ RUN userdel -r ubuntu 2>/dev/null || true \
     && echo "${USERNAME} ALL=(ALL) NOPASSWD:ALL" > /etc/sudoers.d/${USERNAME} \
     && chmod 0440 /etc/sudoers.d/${USERNAME}
 
+# Practice-only passwords so `su`, `su - dev`, `passwd` etc. can be tried.
+# Never use passwords like these on a real machine.
+RUN echo "root:root" | chpasswd \
+    && echo "${USERNAME}:${USERNAME}" | chpasswd
+
 USER ${USERNAME}
 WORKDIR /home/${USERNAME}
 

@@ -73,7 +73,43 @@ Which file does a non-login interactive shell read instead of `~/.profile`?
 
 ```
 
-## Task 11: Clean up
+## Task 11: Users and groups
+
+```bash
+
+```
+
+Which fields differ between alice's and bob's `/etc/passwd` lines (step 5), and why?
+
+What does `-a` in `usermod -aG` protect you from?
+
+## Task 12: Switch users, lock accounts, sudo
+
+```bash
+
+```
+
+Whose password does `su` ask for, and whose does `sudo` ask for?
+
+## Task 13: File permissions on a shared folder
+
+```bash
+
+```
+
+Why did `app.sh` not get the `developers` group in step 5?
+
+Could `bob` delete `app.sh` before step 10? What decides that?
+
+What did the special bits on `/tmp` and `/usr/bin/passwd` do (step 12)?
+
+## Task 14: Delete users and groups
+
+```bash
+
+```
+
+## Task 15: Clean up
 
 ```bash
 

@@ -4,6 +4,20 @@ A personal workspace for learning DevOps: notes, hands-on experiments, and refer
 
 Study order and weekly milestones: see [00_Learning_Plan.md](00_Learning_Plan.md).
 
+## Repository layout
+
+| Folder | What is inside |
+| --- | --- |
+| [01_Working_with_shell](01_Working_with_shell/) | Shell basics, paths, filesystem, users and permissions, SSH lab, practice assignment and daily practice log |
+| [02_Package_Manager](02_Package_Manager/) | APT, processes and job control |
+| [03_Working_With_Shell](03_Working_With_Shell/) | Compression, searching files, grep, I/O redirection, Vim |
+| [04_Networking](04_Networking/) | Networking foundations, network types, topologies, OSI and TCP/IP models |
+| [05_Docker](05_Docker/) | Docker fundamentals and lab |
+| [06_CICD_Terraform](06_CICD_Terraform/) | Git and CI/CD, Terraform labs |
+| [ssh-lab-ui](ssh-lab-ui/) | Browser lab: steps with Run / Copy buttons and a live terminal |
+| [colab](colab/) | Google Colab notebook with every lab command |
+| [Interview_Commands.md](Interview_Commands.md) | Interview cheat sheet |
+
 ## How notes are kept
 
 - **Obsidian (local):** this repository is used as an Obsidian vault. Notes are plain Markdown files and link to each other with `[[wikilinks]]`, so you can browse them in Obsidian or any text editor.
@@ -22,6 +36,7 @@ The Markdown files in this repo are the source of truth. Notion holds a copy for
 The repo includes a [Dockerfile](Dockerfile) and [compose.yaml](compose.yaml) that run an Ubuntu 24.04 container for safe hands-on practice.
 
 - You log in as user `dev`, who can use `sudo` without a password.
+- Practice passwords: `root` / `root` and `dev` / `dev` (so `su -` and `su - dev` work). Never use passwords like these on a real machine.
 - The repo is mounted at `~/devops` inside the container, so edits show up on both sides.
 - The home folder (`/home/dev`) is kept in a Docker volume, so shell history and files you create there survive restarts.
 

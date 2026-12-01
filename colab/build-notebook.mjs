@@ -20,9 +20,9 @@ const add = (colabDir, repoDir) => {
   walk(repoDir);
 };
 add("/scripts/lab-files", path.join(root, "01_Working_with_shell/labs/lab-files"));
-add("/work/lab-ci", path.join(root, "03_CICD_Terraform/lab-ci"));
-add("/work/lab-tf", path.join(root, "03_CICD_Terraform/lab-tf"));
-add("/work/lab-docker", path.join(root, "02_Docker/lab-docker"));
+add("/work/lab-ci", path.join(root, "06_CICD_Terraform/lab-ci"));
+add("/work/lab-tf", path.join(root, "06_CICD_Terraform/lab-tf"));
+add("/work/lab-docker", path.join(root, "05_Docker/lab-docker"));
 const FILES = {};
 for (const [dest, src] of Object.entries(FILE_SOURCES)) FILES[dest] = fs.readFileSync(src, "utf8").replace(/\r\n/g, "\n");
 

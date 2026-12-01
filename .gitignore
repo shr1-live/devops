@@ -1,0 +1,8 @@
+# Obsidian per-machine state
+.obsidian/workspace.json
+.obsidian/workspaces.json
+.obsidian/cache
+
+# OS / editor
+.DS_Store
+Thumbs.db

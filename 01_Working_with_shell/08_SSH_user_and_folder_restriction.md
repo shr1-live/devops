@@ -1,6 +1,6 @@
 # SSH User and Folder Restriction
 
-Plan: [[00_Learning_Plan]] (Week 1: users, permissions, SSH hardening). Builds on [[05_Filesystem_and_permissions]].
+Plan: [[00_Learning_Plan]] (Week 1: users, permissions, SSH hardening). Builds on [[07_Filesystem_and_permissions]].
 
 **Task:** create an SSH user on a local Linux box, give it to another person, and make sure that person cannot see or touch *my* folders. Then prove it.
 
@@ -196,4 +196,4 @@ Cleanup: `sudo userdel -r guest; sudo userdel guestsftp; sudo userdel -r shivans
 4. *Give a contractor upload-only access?* → SFTP-only user, `ForceCommand internal-sftp`, `ChrootDirectory` owned by root, writable `upload/` inside.
 5. *Can root read your `700` folder?* → Yes. Protection from root needs encryption, not permissions.
 
-Next: [[05_Filesystem_and_permissions]] quick check, then processes and systemd.
+Next: [[07_Filesystem_and_permissions]] quick check, then processes and systemd.

@@ -21,6 +21,6 @@ Every step is one short command with a plain-English note under it. A step turns
 | 7 | Terraform (Week 3) | init, validate, plan, apply, output, state list | variables, fmt, state file, destroy | modules, for_each, resource addresses | Toolbox (7682) |
 | 8 | Cloud AWS / Azure (Week 3) | who am I, S3, EC2, resource groups (copy only) | IAM, VPC, subnets, security groups (copy only) | ECR, logs, assume role, OIDC (copy only) | Copy only |
 
-The sample files the steps copy (`access.log`, small scripts, NGINX configs) are in `labs/lab-files`, the Docker example is in `../02_Docker/lab-docker`, and the workflow and Terraform examples are in `../03_CICD_Terraform`. The topics themselves are defined in `ssh-lab-ui/lab-topics.js`.
+The sample files the steps copy (`access.log`, small scripts, NGINX configs) are in `labs/lab-files`, the Docker example is in `../05_Docker/lab-docker`, and the workflow and Terraform examples are in `../06_CICD_Terraform`. The topics themselves are defined in `ssh-lab-ui/lab-topics.js`.
 
 The Week 1 milestone script is in `labs/week1-milestone/week1-milestone.sh` (`sudo bash week1-milestone.sh all`, then `verify`).
